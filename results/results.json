@@ -1,0 +1,13 @@
+{
+  "capacity_blocks": 1024,
+  "n_returns": 4756,
+  "full_hit_dist_below": 1.0,
+  "full_hit_dist_above": 0.6314,
+  "p_below_after_below": 0.8215,
+  "p_below_after_above": 0.5765,
+  "waste_frac": 0.1636,
+  "waste_frac_prev_below": 0.1213,
+  "waste_frac_prev_above": 0.2028,
+  "reuse_frac_cap256": 0.671,
+  "reuse_frac_cap4096": 0.9997
+}
